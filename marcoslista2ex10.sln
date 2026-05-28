@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "marcoslista2ex10", "marcoslista2ex10\marcoslista2ex10.csproj", "{C66C3252-F2F2-4204-93FC-E07EEC35E8DF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C66C3252-F2F2-4204-93FC-E07EEC35E8DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C66C3252-F2F2-4204-93FC-E07EEC35E8DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C66C3252-F2F2-4204-93FC-E07EEC35E8DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C66C3252-F2F2-4204-93FC-E07EEC35E8DF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {56C715E4-FB48-452E-85A7-33F260DC1CC9}
+	EndGlobalSection
+EndGlobal
